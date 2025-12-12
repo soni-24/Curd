@@ -57,6 +57,8 @@ res.status(500).json({error:error.message});
 
 })
 
+
+console.log(process.env.PORT)
 const PORT = process.env.PORT || 5000;
 const MONGODBURL = process.env.MONGODB_URL;
 
